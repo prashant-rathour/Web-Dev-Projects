@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #dfdfdf;
+        }
+        #experience table, #education table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        #experience th, #experience td, #education th, #education td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+        #about-me, #skills, #experience, #projects, #education, #contact {
+            padding: 20px;
+        }
+        #skills ul {
+            list-style-type: square;
+        }
+         header, footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+        }
+         header h1 {
+            margin: 0;
+        }
+         header p {
+            margin: 5px 0 0;
+        }
+         footer p {
+            margin: 0;
+        }
+         hr {
+            border: none;
+            border-top: 1px solid #ccc;
+            margin: 20px 0;
+        }
+
+        #projects h3 {
+            margin-top: 20px;
+        }
+         a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+         a:hover {
+            text-decoration: underline;
+        }
+
+        #experience th, #education th {
+            background-color: #f2f2f2;
+        }
+         @media (max-width: 600px) {
+            #experience table, #education table {
+                font-size: 14px;
+            }
+        }
+
+        /* Animation for header paragraph */
+        @keyframes slideLeftToRight {
+            0% {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+        }
+
+        header p {
+            animation: slideLeftToRight 15s linear infinite;
+            white-space: nowrap;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+     <header>
+        <h1>Prashant Rathour</h1>
+        <p>B.Tech Computer Science Student | Full Stack Developer | IoT Enthusiast</p>
+        <hr>
+     </header>
+
+    <!-- About Me Section -->
+    <section id="about-me">
+        <h2>About Me</h2>
+        <p>I am a Computer Science undergraduate at Galgotias University with strong interest in Full Stack Development, IoT, and AI-based applications. I have experience leading hardware-software integrated projects and participating in hackathons. My goal is to secure a high-impact software engineering role in a product-based company.</p>
+        <hr>
+    </section>
+     
+
+    <!-- Skills Section --> 
+    <section id="skills">
+        <h2>Skills</h2>
+           <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Firebase (Realtime Database)</li>
+            <li>ESP32, Arduino, Sensors Integration</li>
+            <li>Git & GitHub</li>
+            <li>Problem Solving & Algorithms</li>
+        </ul>
+        <hr>
+    </section>
+
+    <!-- Experience Section -->
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <table border="1" cellpadding="10" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Role</th>
+                    <th>Organization</th>
+                    <th>Duration</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Project Lead - NavAssist</td>
+                    <td>Galgotias University</td>
+                    <td>2025</td>
+                </tr>
+                <tr>
+                    <td>Full Stack Learner</td>
+                    <td>Self Learning & Projects</td>
+                    <td>2025 - Present</td>
+                </tr>
+        </table>
+        <hr>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <h3 id="project1">1.NavAssist - Smart Assistive Stick</h3>
+        <p>Developed an IoT-based smart stick for visually impaired individuals using ESP32, ESP32-CAM, GPS, and Firebase integration.</p>
+        <ul>
+            <li>Real-time hazard detection (Obstacle, Water, Darkness)</li>
+            <li>Firebase-based monitoring system</li>
+            <li>GPS-based location tracking</li>
+            <li>Mobile app integration with Flutter</li>
+        </ul>
+        
+        <h3 id="project2">2.Mintlify Documentation Website Clone</h3>
+        <p>Built a frontend clone of the Mintlify documentation website using HTML and CSS. The goal was to replicate the layout and design as closely as possible.</p>
+        <ul>
+            <li>Responsive design using CSS Flexbox and Grid</li>
+            <li>Interactive navigation and search functionality</li>
+            <li>Accurate replication of Mintlify's visual design and layout</li>
+        </ul>
+    <hr>
+    </section>
+
+    <!-- Education Section -->
+     <section id="education">
+        <h2>Education</h2>
+        <table border="1" cellpadding="10" cellspacing="0">
+            <thead>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Board</th>
+                    <th>Percentage</th>
+                    <th>year</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                  <tr>
+                    <td>B.Tech Computer Science</td>
+                    <td>Galgotias University</td>
+                    <td>University</td>
+                    <td>8.85 CGPA</td>
+                    <td>2023 - 2027 (Expected)</td>
+                </tr>
+                 <tr>
+                    <td>Senior Secondary (12th)</td>
+                    <td>Asha Public School</td>
+                    <td>CBSE</td>
+                    <td>71.8%</td>
+                    <td>2023</td>
+                </tr>
+                    <tr>
+                        <td>Secondary (10th)</td>
+                        <td>Asha Public School</td>
+                        <td>CBSE</td>
+                        <td>69.8%</td>
+                        <td>2021</td>
+            </tbody>
+        </table>
+        <hr>
+     </section>
+
+     <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:prashantk7368@gmail.com">prashantk7368@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/prashant-rathour/" target="_blank">linkedin.com/in/prashant-rathour/</a></p>
+            <p>Mobile: +91 9555174393</p>
+            <hr>
+        </section>
+
+        <!-- copyright & Footer -->
+        <footer>
+            <p>&copy; 2024 Prashant Rathour. All rights reserved.</p>
+        </footer>
+
+</body>
+</html>

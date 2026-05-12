@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galgotias University - Best Private University in India</title>
+    <link rel="shortcut icon" href="images.jpeg" type="image/jpeg">
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul { list-style: none; }
+        img { max-width: 100%; }
+
+        /* ===== TOP BAR ===== */
+        .top-bar {
+            background: #1a1a2e;
+            color: #ccc;
+            font-size: 13px;
+            padding: 6px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .top-bar-left {
+            display: flex;
+            gap: 25px;
+        }
+        .top-bar-left span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .top-bar-right {
+            display: flex;
+            gap: 18px;
+        }
+        .top-bar-right a:hover { color: #f39c12; }
+
+        /* ===== HEADER / NAVBAR ===== */
+        .header {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            height: 75px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: 900;
+            font-size: 20px;
+        }
+        .logo-text h1 {
+            font-size: 22px;
+            color: #1a1a2e;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        .logo-text p {
+            font-size: 10px;
+            color: #e74c3c;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 8px;
+        }
+        .nav-menu li {
+            position: relative;
+        }
+        .nav-menu li a {
+            padding: 8px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a1a2e;
+            transition: all 0.3s;
+            border-radius: 4px;
+            display: block;
+        }
+        .nav-menu li a:hover {
+            color: #e74c3c;
+            background: #fef0f0;
+        }
+        .nav-menu li:hover .dropdown {
+            display: block;
+        }
+        .dropdown {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #fff;
+            min-width: 220px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            border-radius: 0 0 8px 8px;
+            border-top: 3px solid #e74c3c;
+            z-index: 100;
+        }
+        .dropdown li a {
+            padding: 10px 20px;
+            font-size: 13px;
+            font-weight: 500;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .dropdown li a:hover {
+            background: #e74c3c;
+            color: #fff;
+        }
+        .apply-btn {
+            background: #e74c3c;
+            color: #fff !important;
+            padding: 10px 28px !important;
+            border-radius: 25px !important;
+            font-weight: 700 !important;
+            transition: all 0.3s !important;
+        }
+        .apply-btn:hover {
+            background: #c0392b !important;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(231,76,60,0.4);
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            position: relative;
+            height: 600px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="%231a1a2e" stop-opacity="0.9"/><stop offset="100%" stop-color="%230f3460" stop-opacity="0.7"/></linearGradient></defs><rect fill="url(%23g)" width="1440" height="600"/><circle cx="200" cy="300" r="150" fill="%23e74c3c" opacity="0.05"/><circle cx="1200" cy="200" r="200" fill="%23f39c12" opacity="0.05"/><circle cx="700" cy="500" r="180" fill="%233498db" opacity="0.04"/></svg>') center/cover;
+        }
+        .hero-shapes {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+        }
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.06;
+        }
+        .shape-1 { width: 400px; height: 400px; background: #e74c3c; top: -100px; right: -100px; }
+        .shape-2 { width: 300px; height: 300px; background: #3498db; bottom: -80px; left: -80px; }
+        .shape-3 { width: 200px; height: 200px; background: #f39c12; top: 50%; left: 60%; }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 0 80px;
+            max-width: 750px;
+        }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(231,76,60,0.2);
+            color: #ff6b6b;
+            padding: 6px 20px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 1px solid rgba(231,76,60,0.3);
+        }
+        .hero h2 {
+            font-size: 48px;
+            color: #fff;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        .hero h2 span {
+            color: #e74c3c;
+        }
+        .hero p {
+            color: #b0b0c0;
+            font-size: 17px;
+            margin-bottom: 35px;
+            line-height: 1.8;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        .btn-primary {
+            background: #e74c3c;
+            color: #fff;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        .btn-primary:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(231,76,60,0.4);
+        }
+        .btn-outline {
+            border: 2px solid rgba(255,255,255,0.3);
+            color: #fff;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        .btn-outline:hover {
+            border-color: #fff;
+            background: rgba(255,255,255,0.1);
+        }
+        .hero-stats {
+            position: absolute;
+            right: 80px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 2;
+        }
+        .hero-stat-card {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 25px 30px;
+            text-align: center;
+            min-width: 180px;
+        }
+        .hero-stat-card h3 {
+            color: #e74c3c;
+            font-size: 32px;
+            font-weight: 800;
+        }
+        .hero-stat-card p {
+            color: #b0b0c0;
+            font-size: 13px;
+            margin: 0;
+        }
+
+        /* ===== MARQUEE / TICKER ===== */
+        .ticker {
+            background: #e74c3c;
+            color: #fff;
+            padding: 10px 0;
+            font-size: 14px;
+            font-weight: 600;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .ticker marquee {
+            display: inline-block;
+        }
+        .ticker span {
+            margin: 0 30px;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about-section {
+            padding: 80px 80px;
+            display: flex;
+            gap: 60px;
+            align-items: center;
+            background: #fff;
+        }
+        .about-image {
+            flex: 1;
+            min-width: 400px;
+        }
+        .about-image-box {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .about-image-box::after {
+            content: '🏛️';
+            font-size: 120px;
+            opacity: 0.3;
+        }
+        .campus-badge {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: #e74c3c;
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-weight: 700;
+        }
+        .campus-badge span { font-size: 22px; display: block; }
+        .about-text {
+            flex: 1;
+        }
+        .section-tag {
+            display: inline-block;
+            color: #e74c3c;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+        .section-title {
+            font-size: 36px;
+            color: #1a1a2e;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+        .section-title span { color: #e74c3c; }
+        .about-text p {
+            color: #666;
+            font-size: 15px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 25px;
+        }
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            color: #1a1a2e;
+            font-size: 14px;
+        }
+        .about-feature .icon {
+            width: 36px;
+            height: 36px;
+            background: #fef0f0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+        }
+
+        /* ===== PROGRAMS SECTION ===== */
+        .programs-section {
+            padding: 80px 80px;
+            background: #f8f9fb;
+        }
+        .programs-section .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+        .program-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            transition: all 0.3s;
+            border: 1px solid #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+        .program-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(231,76,60,0.15);
+            border-color: #e74c3c;
+        }
+        .program-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #e74c3c, #f39c12);
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+        .program-card:hover::before { transform: scaleX(1); }
+        .program-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #fef0f0, #fff5f5);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+        .program-card h3 {
+            font-size: 18px;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .program-card p {
+            color: #888;
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .program-link {
+            color: #e74c3c;
+            font-weight: 700;
+            font-size: 13px;
+        }
+        .program-link:hover { text-decoration: underline; }
+
+        /* ===== STATS SECTION ===== */
+        .stats-section {
+            background: linear-gradient(135deg, #1a1a2e, #0f3460);
+            padding: 60px 80px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .stat-item {
+            text-align: center;
+            color: #fff;
+        }
+        .stat-item h3 {
+            font-size: 48px;
+            font-weight: 800;
+            color: #e74c3c;
+        }
+        .stat-item p {
+            font-size: 15px;
+            color: #b0b0c0;
+            margin-top: 5px;
+            font-weight: 600;
+        }
+        .stat-divider {
+            width: 1px;
+            height: 60px;
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* ===== WHY GALGOTIAS ===== */
+        .why-section {
+            padding: 80px 80px;
+            background: #fff;
+        }
+        .why-section .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .why-card {
+            background: linear-gradient(135deg, #f8f9fb, #fff);
+            border-radius: 16px;
+            padding: 35px 30px;
+            border: 1px solid #eee;
+            transition: all 0.3s;
+        }
+        .why-card:hover {
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+        .why-card .why-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+        .why-card:nth-child(1) .why-icon { background: #fef0f0; }
+        .why-card:nth-child(2) .why-icon { background: #e8f4fd; }
+        .why-card:nth-child(3) .why-icon { background: #fef5e7; }
+        .why-card:nth-child(4) .why-icon { background: #eafaf1; }
+        .why-card:nth-child(5) .why-icon { background: #f4ecf7; }
+        .why-card:nth-child(6) .why-icon { background: #fdf2e9; }
+        .why-card h3 {
+            font-size: 18px;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .why-card p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* ===== PLACEMENTS SECTION ===== */
+        .placements-section {
+            padding: 80px 80px;
+            background: #f8f9fb;
+        }
+        .placements-section .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .placements-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        .placement-stat {
+            background: #fff;
+            border-radius: 16px;
+            padding: 30px 40px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            min-width: 200px;
+        }
+        .placement-stat h3 {
+            font-size: 36px;
+            color: #e74c3c;
+            font-weight: 800;
+        }
+        .placement-stat p {
+            color: #666;
+            font-size: 14px;
+            margin-top: 5px;
+            font-weight: 600;
+        }
+        .recruiters {
+            text-align: center;
+        }
+        .recruiters h3 {
+            font-size: 20px;
+            color: #1a1a2e;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        .recruiter-logos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .recruiter-logo {
+            width: 130px;
+            height: 65px;
+            background: #fff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            font-weight: 700;
+            color: #999;
+            font-size: 14px;
+            border: 1px solid #f0f0f0;
+            transition: all 0.3s;
+        }
+        .recruiter-logo:hover {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+            transform: scale(1.05);
+        }
+
+        /* ===== CAMPUS LIFE ===== */
+        .campus-section {
+            padding: 80px 80px;
+            background: #fff;
+        }
+        .campus-section .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .campus-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: 250px 250px;
+            gap: 20px;
+        }
+        .campus-card {
+            border-radius: 16px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 25px;
+            cursor: pointer;
+        }
+        .campus-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            z-index: 1;
+        }
+        .campus-card:nth-child(1) {
+            grid-row: span 2;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        .campus-card:nth-child(2) { background: linear-gradient(135deg, #3498db, #2980b9); }
+        .campus-card:nth-child(3) { background: linear-gradient(135deg, #2ecc71, #27ae60); }
+        .campus-card:nth-child(4) { background: linear-gradient(135deg, #f39c12, #e67e22); }
+        .campus-card:nth-child(5) { background: linear-gradient(135deg, #9b59b6, #8e44ad); }
+        .campus-card-content {
+            position: relative;
+            z-index: 2;
+            color: #fff;
+        }
+        .campus-card-content h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .campus-card-content p {
+            font-size: 13px;
+            opacity: 0.85;
+        }
+        .campus-card-emoji {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 60px;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        /* ===== ACCREDITATIONS ===== */
+        .accreditations-section {
+            padding: 60px 80px;
+            background: #f8f9fb;
+            text-align: center;
+        }
+        .accreditations-section .section-header {
+            margin-bottom: 40px;
+        }
+        .accreditation-logos {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .accreditation-item {
+            background: #fff;
+            border-radius: 16px;
+            padding: 25px 35px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            min-width: 150px;
+        }
+        .accreditation-item .acc-icon {
+            font-size: 36px;
+        }
+        .accreditation-item h4 {
+            font-size: 16px;
+            color: #1a1a2e;
+            font-weight: 700;
+        }
+        .accreditation-item p {
+            font-size: 11px;
+            color: #999;
+        }
+
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            padding: 70px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .cta-text h2 {
+            font-size: 36px;
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .cta-text p {
+            color: rgba(255,255,255,0.85);
+            font-size: 16px;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        .btn-white {
+            background: #fff;
+            color: #e74c3c;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s;
+        }
+        .btn-white:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+        .btn-outline-white {
+            border: 2px solid rgba(255,255,255,0.5);
+            color: #fff;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s;
+        }
+        .btn-outline-white:hover {
+            border-color: #fff;
+            background: rgba(255,255,255,0.15);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #1a1a2e;
+            color: #ccc;
+            padding: 60px 80px 0;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .footer-about h3 {
+            font-size: 22px;
+            color: #fff;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+        .footer-about h3 span { color: #e74c3c; }
+        .footer-about p {
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .social-links {
+            display: flex;
+            gap: 10px;
+        }
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            font-size: 14px;
+            color: #ccc;
+        }
+        .social-link:hover {
+            background: #e74c3c;
+            color: #fff;
+            transform: translateY(-3px);
+        }
+        .footer-column h4 {
+            font-size: 16px;
+            color: #fff;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        .footer-column ul li a {
+            font-size: 14px;
+            color: #999;
+            transition: all 0.3s;
+        }
+        .footer-column ul li a:hover {
+            color: #e74c3c;
+            padding-left: 5px;
+        }
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+            font-size: 13px;
+            color: #666;
+        }
+        .footer-bottom-links {
+            display: flex;
+            gap: 20px;
+        }
+        .footer-bottom-links a { color: #666; }
+        .footer-bottom-links a:hover { color: #e74c3c; }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .programs-grid { grid-template-columns: repeat(2, 1fr); }
+            .why-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-section { flex-direction: column; padding: 60px 30px; }
+            .about-image { min-width: auto; }
+            .hero-stats { display: none; }
+            .hero-content { padding: 0 40px; }
+            .hero h2 { font-size: 36px; }
+            .stats-section { flex-wrap: wrap; gap: 30px; padding: 60px 30px; }
+            .stat-divider { display: none; }
+            .campus-grid { grid-template-columns: repeat(2, 1fr); }
+            .campus-card:nth-child(1) { grid-row: auto; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .cta-section { flex-direction: column; text-align: center; gap: 25px; }
+            .nav-container, .top-bar, .programs-section, .why-section, .placements-section, .campus-section, .accreditations-section, .cta-section, .footer { padding-left: 30px; padding-right: 30px; }
+        }
+        @media (max-width: 768px) {
+            .nav-menu { display: none; }
+            .programs-grid { grid-template-columns: 1fr; }
+            .why-grid { grid-template-columns: 1fr; }
+            .hero { height: 500px; }
+            .hero h2 { font-size: 28px; }
+            .campus-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .placements-stats { flex-direction: column; align-items: center; }
+            .hero-buttons { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span>📞 +91 120 4370000</span>
+            <span>📧 info@galgotiasuniversity.edu.in</span>
+            <span>📍 Greater Noida, Uttar Pradesh</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#">Alumni</a>
+            <a href="#">Careers</a>
+            <a href="#">Student Login</a>
+            <a href="#">Faculty Login</a>
+        </div>
+    </div>
+
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">GU</div>
+                <div class="logo-text">
+                    <h1>GALGOTIAS</h1>
+                    <p>University &bull; Greater Noida</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li>
+                    <a href="#">About Us</a>
+                    <ul class="dropdown">
+                        <li><a href="#">About University</a></li>
+                        <li><a href="#">Vision &amp; Mission</a></li>
+                        <li><a href="#">Chancellor's Message</a></li>
+                        <li><a href="#">Vice Chancellor's Message</a></li>
+                        <li><a href="#">Accreditations</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Academics</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Schools</a></li>
+                        <li><a href="#">Departments</a></li>
+                        <li><a href="#">Programs Offered</a></li>
+                        <li><a href="#">Academic Calendar</a></li>
+                        <li><a href="#">Examination</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Admissions</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Admission Process</a></li>
+                        <li><a href="#">Eligibility Criteria</a></li>
+                        <li><a href="#">Fee Structure</a></li>
+                        <li><a href="#">Scholarships</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Placements</a></li>
+                <li>
+                    <a href="#">Research</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Research Centers</a></li>
+                        <li><a href="#">Publications</a></li>
+                        <li><a href="#">Patents</a></li>
+                        <li><a href="#">PhD Programs</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Campus Life</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#" class="apply-btn">Apply Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🏆 NAAC A+ Accredited University</div>
+            <h2>Shape Your Future at <span>Galgotias University</span></h2>
+            <p>A premier institution committed to academic excellence, innovation, and holistic development. Join 35,000+ students building their future with world-class education.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-primary">Explore Programs →</a>
+                <a href="#" class="btn-outline">Virtual Campus Tour</a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="hero-stat-card">
+                <h3>35K+</h3>
+                <p>Students Enrolled</p>
+            </div>
+            <div class="hero-stat-card">
+                <h3>200+</h3>
+                <p>Programs Offered</p>
+            </div>
+            <div class="hero-stat-card">
+                <h3>95%</h3>
+                <p>Placement Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TICKER ===== -->
+    <div class="ticker">
+        <marquee behavior="scroll" direction="left" scrollamount="6">
+            <span>📢 Admissions Open for 2026-27 — Apply Now!</span>
+            <span>🏆 Ranked among Top Private Universities by NIRF</span>
+            <span>🎓 Convocation 2026 — Congratulations to all Graduates!</span>
+            <span>🔬 International Research Conference — March 2026</span>
+            <span>💼 Placement Drive 2026 — 1500+ Offers from Top MNCs</span>
+        </marquee>
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about-section">
+        <div class="about-image">
+            <div class="about-image-box">
+                <div class="campus-badge">
+                    <span>52 Acres</span>
+                    Campus Area
+                </div>
+            </div>
+        </div>
+        <div class="about-text">
+            <div class="section-tag">About Us</div>
+            <h2 class="section-title">Welcome to <span>Galgotias University</span></h2>
+            <p>Established under the Uttar Pradesh Galgotias University Act 2011, Galgotias University is located in Greater Noida, one of the fastest-growing educational hubs of India.</p>
+            <p>The university offers a wide range of undergraduate, postgraduate, and doctoral programs across multiple disciplines. With state-of-the-art infrastructure, experienced faculty, and a strong emphasis on research and innovation, Galgotias University is committed to shaping the leaders of tomorrow.</p>
+            <div class="about-features">
+                <div class="about-feature">
+                    <div class="icon">🎓</div>
+                    <span>200+ Programs</span>
+                </div>
+                <div class="about-feature">
+                    <div class="icon">🏆</div>
+                    <span>NAAC A+ Grade</span>
+                </div>
+                <div class="about-feature">
+                    <div class="icon">🔬</div>
+                    <span>50+ Research Labs</span>
+                </div>
+                <div class="about-feature">
+                    <div class="icon">🌍</div>
+                    <span>Global Partnerships</span>
+                </div>
+                <div class="about-feature">
+                    <div class="icon">💼</div>
+                    <span>Top Placements</span>
+                </div>
+                <div class="about-feature">
+                    <div class="icon">📚</div>
+                    <span>Digital Library</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROGRAMS SECTION ===== -->
+    <section class="programs-section">
+        <div class="section-header">
+            <div class="section-tag">Our Programs</div>
+            <h2 class="section-title">Schools &amp; <span>Programs</span></h2>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="program-icon">💻</div>
+                <h3>School of Computing</h3>
+                <p>B.Tech, M.Tech, BCA, MCA in Computer Science, AI, Data Science, Cyber Security</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">⚡</div>
+                <h3>School of Engineering</h3>
+                <p>B.Tech in ECE, EEE, Mechanical, Civil & more with hands-on lab experience</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">📊</div>
+                <h3>School of Business</h3>
+                <p>BBA, MBA, B.Com, M.Com with specializations in Finance, Marketing, HR</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">⚖️</div>
+                <h3>School of Law</h3>
+                <p>BA LLB, BBA LLB, LLM - Comprehensive legal education with moot courts</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">💊</div>
+                <h3>School of Pharmacy</h3>
+                <p>B.Pharm, M.Pharm, D.Pharm with modern pharmaceutical laboratories</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🏥</div>
+                <h3>School of Health Sciences</h3>
+                <p>BPT, B.Sc Nursing, Biotech with clinical training and research focus</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🎨</div>
+                <h3>School of Media</h3>
+                <p>BA, MA in Journalism, Mass Communication, Film Making, Animation</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">📐</div>
+                <h3>School of Liberal Arts</h3>
+                <p>BA, MA in English, Psychology, Economics, Political Science & more</p>
+                <a href="#" class="program-link">View Programs →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS SECTION ===== -->
+    <section class="stats-section">
+        <div class="stat-item">
+            <h3>35,000+</h3>
+            <p>Students</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <h3>1,500+</h3>
+            <p>Faculty Members</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <h3>200+</h3>
+            <p>Programs</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <h3>500+</h3>
+            <p>Recruiters</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+            <h3>50+</h3>
+            <p>International Partners</p>
+        </div>
+    </section>
+
+    <!-- ===== WHY GALGOTIAS ===== -->
+    <section class="why-section">
+        <div class="section-header">
+            <div class="section-tag">Why Choose Us</div>
+            <h2 class="section-title">Why <span>Galgotias University</span>?</h2>
+        </div>
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon">🏆</div>
+                <h3>NAAC A+ Accredited</h3>
+                <p>Recognized for highest academic standards, quality infrastructure, and excellence in teaching-learning processes by NAAC.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">🌐</div>
+                <h3>Global Collaborations</h3>
+                <p>Partnerships with 50+ international universities offering student exchange programs, joint research, and dual degrees.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">💼</div>
+                <h3>Excellent Placements</h3>
+                <p>95% placement rate with top recruiters like Google, Microsoft, Amazon, Deloitte, TCS, Infosys visiting our campus.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">🔬</div>
+                <h3>Research Excellence</h3>
+                <p>50+ state-of-the-art research labs, 1000+ published papers, and dedicated centers for innovation and entrepreneurship.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">🏛️</div>
+                <h3>World-Class Infrastructure</h3>
+                <p>52-acre campus with smart classrooms, advanced labs, sports facilities, auditorium, and fully Wi-Fi enabled environment.</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">🎯</div>
+                <h3>Industry-Ready Curriculum</h3>
+                <p>Curriculum designed with industry experts, incorporating latest technologies, internships, and skill development programs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PLACEMENTS SECTION ===== -->
+    <section class="placements-section">
+        <div class="section-header">
+            <div class="section-tag">Placements</div>
+            <h2 class="section-title">Our <span>Placement</span> Record</h2>
+        </div>
+        <div class="placements-stats">
+            <div class="placement-stat">
+                <h3>₹52 LPA</h3>
+                <p>Highest Package</p>
+            </div>
+            <div class="placement-stat">
+                <h3>₹6.5 LPA</h3>
+                <p>Average Package</p>
+            </div>
+            <div class="placement-stat">
+                <h3>1500+</h3>
+                <p>Companies Visited</p>
+            </div>
+            <div class="placement-stat">
+                <h3>95%</h3>
+                <p>Placement Rate</p>
+            </div>
+        </div>
+        <div class="recruiters">
+            <h3>Our Top Recruiters</h3>
+            <div class="recruiter-logos">
+                <div class="recruiter-logo">Google</div>
+                <div class="recruiter-logo">Microsoft</div>
+                <div class="recruiter-logo">Amazon</div>
+                <div class="recruiter-logo">Deloitte</div>
+                <div class="recruiter-logo">TCS</div>
+                <div class="recruiter-logo">Infosys</div>
+                <div class="recruiter-logo">Wipro</div>
+                <div class="recruiter-logo">Accenture</div>
+                <div class="recruiter-logo">HCL</div>
+                <div class="recruiter-logo">Cognizant</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CAMPUS LIFE ===== -->
+    <section class="campus-section">
+        <div class="section-header">
+            <div class="section-tag">Campus Life</div>
+            <h2 class="section-title">Life at <span>Galgotias</span></h2>
+        </div>
+        <div class="campus-grid">
+            <div class="campus-card">
+                <div class="campus-card-emoji">🏋️</div>
+                <div class="campus-card-content">
+                    <h3>Sports & Fitness</h3>
+                    <p>World-class sports facilities including cricket, basketball, swimming, gym and more</p>
+                </div>
+            </div>
+            <div class="campus-card">
+                <div class="campus-card-emoji">🎭</div>
+                <div class="campus-card-content">
+                    <h3>Cultural Events</h3>
+                    <p>Annual festivals, competitions & celebrations</p>
+                </div>
+            </div>
+            <div class="campus-card">
+                <div class="campus-card-emoji">🏠</div>
+                <div class="campus-card-content">
+                    <h3>Hostel Life</h3>
+                    <p>Safe, comfortable & modern living spaces</p>
+                </div>
+            </div>
+            <div class="campus-card">
+                <div class="campus-card-emoji">💡</div>
+                <div class="campus-card-content">
+                    <h3>Innovation Hub</h3>
+                    <p>Incubation center for startups & projects</p>
+                </div>
+            </div>
+            <div class="campus-card">
+                <div class="campus-card-emoji">📖</div>
+                <div class="campus-card-content">
+                    <h3>Library</h3>
+                    <p>Digital library with 1 lakh+ books & journals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ACCREDITATIONS ===== -->
+    <section class="accreditations-section">
+        <div class="section-header">
+            <div class="section-tag">Recognitions</div>
+            <h2 class="section-title">Accreditations &amp; <span>Rankings</span></h2>
+        </div>
+        <div class="accreditation-logos">
+            <div class="accreditation-item">
+                <div class="acc-icon">🏅</div>
+                <h4>NAAC A+</h4>
+                <p>Accredited</p>
+            </div>
+            <div class="accreditation-item">
+                <div class="acc-icon">📋</div>
+                <h4>UGC</h4>
+                <p>Recognized</p>
+            </div>
+            <div class="accreditation-item">
+                <div class="acc-icon">🏛️</div>
+                <h4>AICTE</h4>
+                <p>Approved</p>
+            </div>
+            <div class="accreditation-item">
+                <div class="acc-icon">📊</div>
+                <h4>NIRF</h4>
+                <p>Top Ranked</p>
+            </div>
+            <div class="accreditation-item">
+                <div class="acc-icon">🌐</div>
+                <h4>QS Rated</h4>
+                <p>Internationally</p>
+            </div>
+            <div class="accreditation-item">
+                <div class="acc-icon">⭐</div>
+                <h4>NBA</h4>
+                <p>Accredited Programs</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta-section">
+        <div class="cta-text">
+            <h2>Ready to Begin Your Journey?</h2>
+            <p>Admissions are open for 2026-27. Take the first step towards a bright future.</p>
+        </div>
+        <div class="cta-buttons">
+            <a href="#" class="btn-white">Apply Now →</a>
+            <a href="#" class="btn-outline-white">Download Brochure</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h3>GALGOTIAS <span>UNIVERSITY</span></h3>
+                <p>Galgotias University is a premier institution of higher learning committed to providing quality education, fostering research, and developing well-rounded professionals ready to lead in a globalized world.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">f</a>
+                    <a href="#" class="social-link">𝕏</a>
+                    <a href="#" class="social-link">in</a>
+                    <a href="#" class="social-link">▶</a>
+                    <a href="#" class="social-link">📷</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About University</a></li>
+                    <li><a href="#">Admission</a></li>
+                    <li><a href="#">Programs</a></li>
+                    <li><a href="#">Placements</a></li>
+                    <li><a href="#">Research</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Academics</h4>
+                <ul>
+                    <li><a href="#">School of Computing</a></li>
+                    <li><a href="#">School of Engineering</a></li>
+                    <li><a href="#">School of Business</a></li>
+                    <li><a href="#">School of Law</a></li>
+                    <li><a href="#">School of Pharmacy</a></li>
+                    <li><a href="#">School of Sciences</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><a href="#">📍 Plot No.2, Sector 17-A,<br>&nbsp;&nbsp;&nbsp;&nbsp;Greater Noida, UP 203201</a></li>
+                    <li><a href="#">📞 +91 120 4370000</a></li>
+                    <li><a href="#">📧 info@galgotiasuniversity.edu.in</a></li>
+                    <li><a href="#">🌐 www.galgotiasuniversity.edu.in</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Galgotias University. All Rights Reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Sitemap</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
